@@ -7,7 +7,7 @@
   const COMMON_YOUGO = ['確定申告', '還付申告', '源泉徴収票', '収入', '所得', '控除', '確定申告書等作成コーナー', 'e-Tax', 'マイナポータル'];
   const TOOLS = {
     shinkoku: {
-      id: 'shinkoku', name: '申告ノート', logo: '申', slug: 'shinkoku-note', version: '0.5.1', key: 'shinkoku-note.v1',
+      id: 'shinkoku', name: '申告ノート', logo: '申', slug: 'shinkoku-note', version: '0.5.2', key: 'shinkoku-note.v1',
       what: 'どのノートを使えばいいか',
       intro: '確定申告の準備を、目的に合わせた5つのノートに分けました。このページで、あなたに合うノートが分かります。',
       roles: ['pension'],
