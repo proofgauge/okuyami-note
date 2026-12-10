@@ -1,0 +1,22 @@
+{
+  "name": "okuyami-note",
+  "version": "0.1.0",
+  "private": true,
+  "description": "おくやみノート — 家族が亡くなったあとの手続きを、期限の近い順に1つずつ。窓口ごとの持ち物・書類のそろえ方・手引き（簡潔版／詳しい版）。通信なし。",
+  "license": "MIT",
+  "author": "proofgauge",
+  "scripts": {
+    "test": "node --test tests/*.test.js",
+    "build": "node core/scripts/build.js",
+    "check-build": "node core/scripts/build.js --check",
+    "release": "node core/scripts/release.js",
+    "e2e": "node tests/e2e/run.mjs",
+    "e2e:personas": "node tests/e2e/personas.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "playwright-core": "1.65.2"
+  }
+}

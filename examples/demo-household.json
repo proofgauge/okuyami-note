@@ -1,0 +1,419 @@
+{
+ "app": "shinkoku-note",
+ "schemaVersion": 1,
+ "id": "vmxhv0fqo06984d320",
+ "madeBy": "okuyami",
+ "people": [
+  {
+   "id": "pmxhv0fqo1656e7f9b",
+   "label": "父",
+   "name": "試験 一郎",
+   "relation": "other",
+   "birthYear": 1946
+  }
+ ],
+ "filings": {
+  "2026": {
+   "pmxhv0fqo1656e7f9b": {
+    "profile": {
+     "pension": false,
+     "salary": false,
+     "business": false,
+     "medical": true,
+     "housing": false,
+     "hasMyna": null,
+     "device": null,
+     "submit": null
+    },
+    "sogo": null,
+    "sogoManual": false,
+    "nencho": null,
+    "salaryIncome": null,
+    "otherIncome": null,
+    "medical": [],
+    "transport": [],
+    "selfmed": [],
+    "selfmedEffort": {
+     "kinds": [],
+     "issuer": ""
+    },
+    "pension": [],
+    "socialIns": [],
+    "documents": [],
+    "business": null,
+    "result": {
+     "method": null,
+     "filedOn": null,
+     "refund": null,
+     "memo": ""
+    },
+    "memo": "",
+    "locked": false,
+    "guidePrinted": false,
+    "salaries": [],
+    "zatsuWork": [],
+    "noWork": false,
+    "retired": null,
+    "pensionAllWithheld": null,
+    "ippon": {},
+    "docChecks": {},
+    "furusato": [],
+    "housing": null,
+    "juminHow": null,
+    "okuyami": {
+     "death": "2026-11-24",
+     "known": null,
+     "answers": {
+      "pension": "kosei",
+      "work": "mushoku",
+      "hoken": "kouki",
+      "kaigo": "age65",
+      "setai": "no",
+      "yuigon": "none",
+      "fudosan": "kazoku",
+      "souzokunin": "multi",
+      "ex": {
+       "hoken": true,
+       "izoku": true
+      }
+     },
+     "qi": 9,
+     "started": true
+    },
+    "okItem": [
+     {
+      "id": "A01",
+      "done": "2026-11-24",
+      "owner": "",
+      "memo": "",
+      "na": false
+     },
+     {
+      "id": "A02",
+      "done": "2026-11-24",
+      "owner": "長男",
+      "memo": "",
+      "na": false
+     },
+     {
+      "id": "A03",
+      "done": "2026-11-25",
+      "owner": "",
+      "memo": "",
+      "na": false
+     },
+     {
+      "id": "A04",
+      "done": null,
+      "owner": "",
+      "memo": "",
+      "na": false
+     },
+     {
+      "id": "A05",
+      "done": "2026-11-26",
+      "owner": "",
+      "memo": "葬儀費用は長男が立て替え。領収書は青いファイル",
+      "na": false
+     },
+     {
+      "id": "B01",
+      "done": "2026-11-25",
+      "owner": "葬儀社（代わりに提出）",
+      "memo": "",
+      "na": false
+     },
+     {
+      "id": "B02",
+      "done": null,
+      "owner": "",
+      "memo": "",
+      "na": false
+     },
+     {
+      "id": "C01",
+      "done": null,
+      "owner": "長女",
+      "memo": "年金事務所に電話。予約は12月15日 10時",
+      "na": false
+     },
+     {
+      "id": "C02",
+      "done": null,
+      "owner": "",
+      "memo": "",
+      "na": false
+     },
+     {
+      "id": "C03",
+      "done": null,
+      "owner": "",
+      "memo": "",
+      "na": false
+     },
+     {
+      "id": "C04",
+      "done": null,
+      "owner": "",
+      "memo": "",
+      "na": false
+     },
+     {
+      "id": "C05",
+      "done": null,
+      "owner": "",
+      "memo": "",
+      "na": false
+     },
+     {
+      "id": "C06",
+      "done": null,
+      "owner": "",
+      "memo": "",
+      "na": false
+     },
+     {
+      "id": "C07",
+      "done": null,
+      "owner": "",
+      "memo": "",
+      "na": false
+     },
+     {
+      "id": "D01",
+      "done": null,
+      "owner": "",
+      "memo": "",
+      "na": false
+     },
+     {
+      "id": "D02",
+      "done": null,
+      "owner": "",
+      "memo": "",
+      "na": false
+     },
+     {
+      "id": "D03",
+      "done": null,
+      "owner": "",
+      "memo": "",
+      "na": false
+     },
+     {
+      "id": "D04",
+      "done": null,
+      "owner": "",
+      "memo": "",
+      "na": false
+     },
+     {
+      "id": "D05",
+      "done": null,
+      "owner": "",
+      "memo": "",
+      "na": false
+     },
+     {
+      "id": "D06",
+      "done": null,
+      "owner": "",
+      "memo": "",
+      "na": false
+     },
+     {
+      "id": "D07",
+      "done": null,
+      "owner": "",
+      "memo": "",
+      "na": false
+     },
+     {
+      "id": "D08",
+      "done": null,
+      "owner": "",
+      "memo": "",
+      "na": false
+     },
+     {
+      "id": "D09",
+      "done": null,
+      "owner": "",
+      "memo": "",
+      "na": false
+     },
+     {
+      "id": "D10",
+      "done": null,
+      "owner": "",
+      "memo": "",
+      "na": false
+     },
+     {
+      "id": "D11",
+      "done": null,
+      "owner": "",
+      "memo": "",
+      "na": false
+     },
+     {
+      "id": "D12",
+      "done": null,
+      "owner": "",
+      "memo": "",
+      "na": false
+     },
+     {
+      "id": "E01",
+      "done": null,
+      "owner": "",
+      "memo": "",
+      "na": false
+     },
+     {
+      "id": "E02",
+      "done": null,
+      "owner": "",
+      "memo": "",
+      "na": false
+     },
+     {
+      "id": "E03",
+      "done": null,
+      "owner": "",
+      "memo": "",
+      "na": false
+     },
+     {
+      "id": "F01",
+      "done": null,
+      "owner": "",
+      "memo": "",
+      "na": false
+     },
+     {
+      "id": "F02",
+      "done": null,
+      "owner": "",
+      "memo": "",
+      "na": false
+     },
+     {
+      "id": "G01",
+      "done": null,
+      "owner": "",
+      "memo": "",
+      "na": false
+     },
+     {
+      "id": "G02",
+      "done": null,
+      "owner": "",
+      "memo": "",
+      "na": false
+     },
+     {
+      "id": "H01",
+      "done": null,
+      "owner": "",
+      "memo": "",
+      "na": false
+     },
+     {
+      "id": "H02",
+      "done": null,
+      "owner": "",
+      "memo": "",
+      "na": false
+     },
+     {
+      "id": "H03",
+      "done": null,
+      "owner": "",
+      "memo": "",
+      "na": false
+     },
+     {
+      "id": "H04",
+      "done": null,
+      "owner": "",
+      "memo": "",
+      "na": false
+     },
+     {
+      "id": "I01",
+      "done": null,
+      "owner": "",
+      "memo": "",
+      "na": false
+     },
+     {
+      "id": "I02",
+      "done": null,
+      "owner": "",
+      "memo": "",
+      "na": false
+     },
+     {
+      "id": "I03",
+      "done": null,
+      "owner": "",
+      "memo": "",
+      "na": false
+     },
+     {
+      "id": "I04",
+      "done": null,
+      "owner": "",
+      "memo": "",
+      "na": false
+     },
+     {
+      "id": "I05",
+      "done": null,
+      "owner": "",
+      "memo": "",
+      "na": false
+     },
+     {
+      "id": "I06",
+      "done": null,
+      "owner": "",
+      "memo": "",
+      "na": false
+     }
+    ],
+    "okExtra": [
+     {
+      "id": "x-demo1",
+      "title": "菩提寺に四十九日の相談をする",
+      "b": "m1",
+      "done": null,
+      "owner": "母",
+      "memo": ""
+     }
+    ],
+    "okDocs": {
+     "koseki": 1
+    }
+   }
+  }
+ },
+ "payees": [],
+ "trash": [],
+ "settings": {
+  "year": 2026,
+  "filer": "pmxhv0fqo1656e7f9b",
+  "role": null,
+  "mask": {
+   "mynumber": "all",
+   "secret": "all",
+   "card": "keep4"
+  },
+  "bigText": false,
+  "showAll": false,
+  "warnedShared": false,
+  "guideDetail": "short",
+  "split04": true
+ }
+}
